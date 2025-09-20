@@ -34,7 +34,7 @@ ROOT_URLCONF = 'bookshelf.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': ['bookshelf/templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
